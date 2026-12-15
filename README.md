@@ -12,3 +12,12 @@ AI 프로덕트 개발자 15일 교육과정 | 대구가톨릭대학교
 ## AI 서비스 탐색 참고 자료
 - [AI 서비스 탐색 가이드](day01/ai-service-examples.md) — GitHub에서 바로 읽기
 - [AI 서비스 탐색 웹페이지 바로 열기](https://goodssam777.github.io/ai-product-course-2026/day01/ai-service-explorer.html)
+
+
+## 팀별 프로젝트 저장소
+
+| 팀 | 인원 | GitHub | 배포 사이트 |
+|---|---|---|---|
+| 1팀 | 4명 | 추후 등록 | 추후 등록 |
+| 2팀 | 4명 | 추후 등록 | 추후 등록 |
+| 3팀 | 3명 | 추후 등록 | 추후 등록 |
